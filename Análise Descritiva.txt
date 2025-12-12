@@ -1,0 +1,38 @@
+1 - Média de idade por produtos: 
+
+Cosméticos: 34 anos
+Eletrônicos: 50,25 anos
+Livros: 40,25 anos
+Roupas: 26,5 anos
+
+2 - Média idade por gêneros:
+
+Feminina: 30,25 anos
+Masculina: 45,25 anos
+
+3 - Média do valor de compra dos clientes de cada categoria de produto:
+
+Cosméticos: 235
+Eletrônicos: 7200
+Livros: 460
+Roupas: 1150
+
+4 - Média de valor gasto por gênero:
+
+Feminino: 173,12
+Masculino: 957,5
+
+5 - Diferenças de idade e valor de compra entre os gêneros:
+
+O público masculino é mais velho (45 anos) e realiza compras de valor muito maior, principalmente por causa dos eletrônicos. Já o público feminino é mais jovem (30 anos) e compra com mais frequência, mas com ticket médio bem menor.
+
+A loja tem bom alcance entre mulheres, mas ainda não aproveita todo o potencial desse público. Para melhorar, pode aumentar o ticket médio feminino com combos, promoções segmentadas, variedade maior de produtos e programas de fidelidade.
+
+6 - Coeficiente de Variação (CV) dos valores gastos (considerando o desvio padrão populacional) por gênero:
+
+coeficiente de variação masculino:	0,715962196	71,20%
+coeficiente de variação feminino:	0,952213885	95,22%
+
+7 - O que significa os CVs encontrados?
+
+Os CVs mostram que os valores de compra variam bastante em ambos os gêneros, mas a variação é maior no público feminino (95,2%) do que no masculino (71,6%). Isso significa que as mulheres têm gastos mais irregulares e oscilam muito entre compras baratas e médias, enquanto os homens, apesar de comprarem valores mais altos, apresentam um pouco mais de consistência nos gastos.
